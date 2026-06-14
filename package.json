@@ -1,0 +1,17 @@
+{
+  "name": "promo",
+  "private": true,
+  "license": "MIT",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "test": "bun test",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "bun run build && changeset publish"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@changesets/cli": "^2.27.0"
+  }
+}

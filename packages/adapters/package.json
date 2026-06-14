@@ -1,0 +1,43 @@
+{
+  "name": "@promo/adapters",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./payload": {
+      "types": "./dist/payload/index.d.ts",
+      "import": "./dist/payload/index.js",
+      "require": "./dist/payload/index.cjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup --config tsup.config.ts --clean"
+  },
+  "homepage": "https://github.com/REPLACE_ME/promo#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/REPLACE_ME/promo.git",
+    "directory": "packages/adapters"
+  },
+  "bugs": {
+    "url": "https://github.com/REPLACE_ME/promo/issues"
+  },
+  "keywords": ["coupon", "promo-code", "promotion-engine", "discount", "typescript", "bun"],
+  "publishConfig": { "access": "public" },
+  "peerDependencies": {
+    "@promo/core": "workspace:*",
+    "payload": ">=2.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "@promo/core": "workspace:*"
+  }
+}
